@@ -12,7 +12,7 @@ const client = new Client({
   ]
 });
 
-const TOKEN = "MTQ0Njg4NTQ4NzY4NzEwNjY5Mg.GnS_CH.tX5USLv8cjhpo25BaWo7GHbsqaVSDTs6c9bAnY";
+const TOKEN = "YOUR_BOT_TOKEN";
 const PREFIX = "!";
 
 client.once("ready", () => {
